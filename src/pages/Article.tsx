@@ -1,5 +1,5 @@
 import { Link, useParams } from 'react-router'
-import { articles, siteInfo } from '../data/articles'
+import { articles, archivedArticles, siteInfo } from '../data/articles'
 import { Badge } from '@/components/ui/badge'
 import { ArrowLeft, CalendarDays, Clock3, ExternalLink, Tag } from 'lucide-react'
 
@@ -9,11 +9,17 @@ const categoryColor: Record<string, string> = {
   '生物伦理': 'bg-emerald-100 text-emerald-800 border-emerald-200',
   '研究诚信': 'bg-amber-100 text-amber-800 border-amber-200',
   'AI 治理': 'bg-sky-100 text-sky-800 border-sky-200',
+  '医学伦理': 'bg-pink-100 text-pink-800 border-pink-200',
+  '数据伦理': 'bg-indigo-100 text-indigo-800 border-indigo-200',
+  '环境伦理': 'bg-teal-100 text-teal-800 border-teal-200',
+  '动物伦理': 'bg-orange-100 text-orange-800 border-orange-200',
+  '机器人伦理': 'bg-cyan-100 text-cyan-800 border-cyan-200',
+  '军事伦理': 'bg-slate-200 text-slate-800 border-slate-300',
 }
 
 export default function Article() {
   const { slug } = useParams()
-  const article = articles.find((a) => a.slug === slug)
+  const article = [...articles, ...archivedArticles].find((a) => a.slug === slug)
 
   if (!article) {
     return (

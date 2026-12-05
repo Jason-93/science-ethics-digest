@@ -10,6 +10,12 @@ const categoryColor: Record<string, string> = {
   '生物伦理': 'bg-emerald-100 text-emerald-800 border-emerald-200',
   '研究诚信': 'bg-amber-100 text-amber-800 border-amber-200',
   'AI 治理': 'bg-sky-100 text-sky-800 border-sky-200',
+  '医学伦理': 'bg-pink-100 text-pink-800 border-pink-200',
+  '数据伦理': 'bg-indigo-100 text-indigo-800 border-indigo-200',
+  '环境伦理': 'bg-teal-100 text-teal-800 border-teal-200',
+  '动物伦理': 'bg-orange-100 text-orange-800 border-orange-200',
+  '机器人伦理': 'bg-cyan-100 text-cyan-800 border-cyan-200',
+  '军事伦理': 'bg-slate-200 text-slate-800 border-slate-300',
 }
 
 export default function Home() {
@@ -101,9 +107,12 @@ export default function Home() {
 
         {/* All articles */}
         <section>
-          <h2 className="mb-4 font-serif text-xl font-semibold text-stone-800">
-            本期全部报道
-          </h2>
+          <div className="mb-4 flex items-end justify-between gap-4">
+            <h2 className="font-serif text-xl font-semibold text-stone-800">
+              报道资料库
+            </h2>
+            <p className="text-sm text-stone-500">共 {articles.length} 篇 · 按事件日期排列</p>
+          </div>
           <div className="grid gap-6 md:grid-cols-2">
             {rest.map((a) => (
               <Card key={a.slug} className="flex flex-col border-stone-200 bg-white shadow-sm transition hover:shadow-md">
@@ -139,8 +148,8 @@ export default function Home() {
         <section className="mt-14 rounded-lg border border-stone-200 bg-white p-6">
           <h2 className="mb-2 font-serif text-lg font-semibold text-stone-800">关于本站</h2>
           <p className="text-sm leading-relaxed text-stone-600">
-            本站由定时任务驱动更新：每次运行时检索科学伦理与 AI 安全领域的最新事件，
-            撰写包含事件描述与独立分析的报道，追加到内容库并提交至 Git 仓库。
+            本站持续追踪 AI、生物医学、神经科学、环境、数据与技术伦理。
+            内容由定时任务辅助检索和整理，重要事件附事实描述与独立分析，专题短读用于补充不同领域和地区视角。
             所有报道均附来源链接，供读者自行核实。最近更新：{siteInfo.updatedAt}。
           </p>
         </section>
@@ -148,7 +157,7 @@ export default function Home() {
 
       <footer className="border-t border-stone-200 bg-white">
         <div className="mx-auto max-w-6xl px-6 py-6 text-sm text-stone-500">
-          {siteInfo.name} · 科学伦理与 AI 安全事件追踪 · 内容自动更新
+          {siteInfo.name} · 科学、技术与研究伦理事件追踪 · 内容自动更新
         </div>
       </footer>
     </div>
