@@ -33,13 +33,164 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "biomedicine-pharmacotherapy-136-retractions-elsevier-integrity-review-2026",
+    "title": "一本期刊、136 篇撤稿：Elsevier 全面清理《Biomedicine & Pharmacotherapy》",
+    "subtitle": "Retraction Watch 12 月 7 日统计，Elsevier 旗下《Biomedicine & Pharmacotherapy》2026 年已撤稿 136 篇：71 份通知涉及图像，48 份涉及参考文献；还出现署名异常、潜在 AI 使用与伦理审批缺失。论文发表于 2016—2025 年，期刊自 7 月起被 Web of Science 暂停收录。",
+    "category": "研究诚信",
+    "date": "2026-12-07",
+    "readTime": "6 分钟",
+    "featured": true,
+    "tags": [
+      "Elsevier",
+      "论文工厂",
+      "撤稿",
+      "期刊治理"
+    ],
+    "summary": "136 篇撤稿不是 136 个已被证明的造假者，也不能直接证明一家论文工厂操纵了全部论文。它更明确地揭示：图像、引用、署名和伦理审查等基础关卡曾在同一本期刊持续失效，出版社不得不开展全面清理。撤稿是修复记录的必要步骤，却不是期刊治理完成的证明。真正的检验在于问题如何进入同行评议、出版社是否公开可复核的整改证据，以及撤回论文造成的下游引用污染如何被处理。",
+    "eventDescription": [
+      "Retraction Watch 于 12 月 7 日报道，《Biomedicine & Pharmacotherapy》在 2026 年已撤回 136 篇论文。Elsevier 发言人称，这源自出版社研究诚信团队对期刊内容开展的「全面审查」，审查发现图像完整性、作者署名变更与引用方面的疑虑。该刊由 Elsevier 出版，此前也曾成为论文工厂活动的目标。",
+      "在 136 份撤稿通知中，71 份提到图像问题，48 份提到参考文献问题，两类可以在同一篇论文中重叠。具体情形包括一个图版疑似复制自两年前《Stem Cell Research & Therapy》的论文、图像重叠区域被展示为不同样本，以及与正文无关的参考文献；部分作者无法对图像异常或引用理由给出令人满意的解释。其他通知还涉及错误增删作者、潜在 AI 使用疑虑和缺少伦理审批。",
+      "被撤论文的原始发表时间为 2016—2025 年，其中较集中于 2022—2023 年；多数撤稿通知在今年 1—6 月发出。因此，12 月报道的 136 篇是全年累积清理规模，而不是单日撤稿事件。撤稿通知表达了论文证据或出版流程可靠性的丧失，但不同案件的事实与责任并不相同，不能仅凭总数推定每位作者都有主观不端。",
+      "Clarivate 的 Web of Science 已于 7 月暂停该刊收录。Elsevier 当时表示，审计发现图像不端、异常署名变更和引用不规范等不符合政策的做法，并已加强编辑与同行评议流程。Retraction Watch 还回溯，2020 年 Tadople 论文工厂调查曾标记该刊 45 篇可疑论文；当前撤稿批次似乎不与那批论文重叠。Elsevier 表示尚未识别出具体论文工厂或中介，所有新投稿均经过 Check Integrity 及其他编辑筛查。"
+    ],
+    "analysis": [
+      {
+        "heading": "撤稿总数衡量的是清理力度，不是不端发生率的仪表盘",
+        "body": [
+          "同一本期刊一年撤稿 136 篇，当然值得警惕，但这个数字同时受历史存量、专项审查强度、编辑标准和调查资源影响。清理越彻底，短期撤稿数可能越高；一家疏于处理的期刊反而可能显得「干净」。因此，不能把 136 直接换算成论文工厂产量，也不能据此比较所有期刊的真实不端率。",
+          "更准确的阅读方式是拆开证据：71 份图像通知说明哪些问题被确认，48 份引用通知如何影响结论，署名和伦理审批问题各占多少，作者是否回应。还应保留诚实错误、无法提供原始数据与故意操纵之间的区别。撤稿纠正的是文献可靠性，不应在没有调查结论时替代对个人责任的认定。"
+        ]
+      },
+      {
+        "heading": "问题不止在作者端：一本期刊如何放行，决定了损伤能否规模化",
+        "body": [
+          "单篇图像异常可以被看作个别作者问题，136 篇则迫使出版社回答系统性问题：编辑是否核对原始图像，审稿人是否检查引用与实验的对应关系，作者变更为何能通过，伦理审批是否只是形式审查。论文工厂能够利用的并不只是写作捷径，也包括规模化投稿、公式化审稿和编辑超负荷形成的流程缝隙。",
+          "Elsevier 引入完整性筛查是必要措施，但工具名称不能替代治理证据。出版社应公开筛查覆盖范围、人工复核比例、误报处理、编辑利益冲突与复审结果，并说明为何既往 safeguards 未能阻止问题累积。否则，「全面审查」可能只清除已经暴露的库存，而没有改变让问题论文持续进入的生产机制。"
+        ]
+      },
+      {
+        "heading": "撤回论文只是起点，恢复收录前还要修复下游信任",
+        "body": [
+          "被撤论文仍可能留在综述、临床参考、机构考核与训练数据中。出版社和数据库需要把撤稿标记同步到引用记录，并鼓励引用者检查结论是否因此改变。对集中于 2022—2023 年的论文，还应评估是否影响了后续研究路线，而不是只把原页面加上撤稿标签。",
+          "Web of Science 的暂停收录把压力放到期刊层面，这是合理的，因为索引信誉不只由单篇作者承担。未来若恢复收录，判断依据不应只是撤稿数量或新工具上线，而应包括独立复核、编辑流程整改、持续抽查和透明进度。对读者而言，最需要的也是一份可检查的整改记录，而不是出版社单方面宣布风暴已经结束。"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2020 年",
+        "title": "Tadople 调查标记该刊可疑论文",
+        "detail": "研究者在跨刊调查中标记该刊 45 篇可疑论文；Retraction Watch 指出当前批次似乎不与之重叠。"
+      },
+      {
+        "date": "2026 年 1—6 月",
+        "title": "全年多数撤稿通知发出",
+        "detail": "被撤论文原发表于 2016—2025 年，较集中于 2022—2023 年。"
+      },
+      {
+        "date": "2026 年 7 月",
+        "title": "Web of Science 暂停收录",
+        "detail": "Elsevier 表示审计发现图像、署名和引用问题，并着手强化编辑与同行评议流程。"
+      },
+      {
+        "date": "2026 年 12 月 7 日",
+        "title": "全年撤稿规模达到 136 篇",
+        "detail": "Retraction Watch 汇总通知并与 Elsevier 核实，报道全面审查及不同问题类型。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Elsevier journal previously targeted by paper mills has retracted 136 papers this year",
+        "publisher": "Retraction Watch",
+        "url": "https://retractionwatch.com/2026/12/07/biomedicine-pharmacotherapy-elsevier-journal-paper-mills-retracted-136-papers-this-year/"
+      },
+      {
+        "title": "An update on indexing status of Biomedicine & Pharmacotherapy",
+        "publisher": "Elsevier / ScienceDirect",
+        "url": "https://www.sciencedirect.com/journal/biomedicine-and-pharmacotherapy/about/news/an-update-on-indexing-status-of-biomedicine-pharmacotherapy"
+      }
+    ]
+  },
+  {
+    "slug": "california-becker-frontier-ai-safety-time-reports-independent-evaluation-2026",
+    "title": "加州参议员提出前沿 AI 安全法案：报告安全工时、独立评估与自我改进限制",
+    "subtitle": "12 月 7 日，加州州参议员 Josh Becker 公布前沿 AI 提案，要求开发者定期报告用于安全的工作时间，接受独立评估，并限制利用 AI 创造更强版本。提案获州总检察长 Rob Bonta 支持；若要在通过后立即生效，需要州参众两院各三分之二支持。",
+    "category": "AI 治理",
+    "date": "2026-12-08",
+    "readTime": "5 分钟",
+    "tags": [
+      "加州",
+      "Josh Becker",
+      "独立评估",
+      "递归自我改进"
+    ],
+    "summary": "加州新的前沿 AI 提案把「安全投入时间」推到披露中心，试图防止能力研发一路加速而安全研究落后。独立评估和自我改进限制则触及更深的治理矛盾：企业能否自己界定何为安全、何为过快的自我增强。不过，目前公开报道尚未给出法案编号、适用门槛与罚则，讨论应停留在提案结构，而不是预设它已形成可执行制度。",
+    "eventDescription": [
+      "《The Sacramento Bee》12 月 8 日报道，加州民主党州参议员、Menlo Park 选区的 Josh Becker 于 12 月 7 日新一届立法会期宣誓日公布前沿 AI 安全提案。提案面向 Claude、Gemini、GPT 等前沿模型的开发者，要求定期报告投入安全的工作时间，安排独立评估者审查，并限制利用 AI 创造更强版本。加州总检察长 Rob Bonta 支持该提案，并计划与 Becker 共同举行记者会。",
+      "Becker 表示，这项措施回应的是能力发展速度快于安全学习的问题。他称其听到来自 AI 安全组织以及大型公司员工的相关担忧，并主张不应把创新与安全描述成只能二选一。《The Information》同日报道将加州即将公布的一组措施称为「pacing bills」，显示这项提案并非孤立动作；《The Sacramento Bee》也指出，未来数周预计还会有其他加州议员提出相关法案。",
+      "Becker 希望法案通过后立即生效。按报道，这需要州众议院和参议院分别取得三分之二支持，而非普通多数。议员当前日程要到 2027 年 1 月 4 日才返回州议会；Becker 则希望以紧急时间表，在数月内推动法案完成立法。提案公布前，州长 Gavin Newsom 曾表示，他本人或继任者 Xavier Becerra 将尽快召集 AI 监管特别会期。",
+      "目前两篇报道披露的是提案方向，而非完整立法文本。报道没有给出法案编号、适用企业的计算或收入门槛、独立评估者如何选定、所谓自我改进限制的判定标准，以及违反义务后的具体罚则。因此，它应被描述为已公布并进入立法进程的提案，不能写成已经生效或必然通过的监管制度。"
+    ],
+    "analysis": [
+      {
+        "heading": "「安全工时」让投入可见，但时间不是安全结果",
+        "body": [
+          "要求定期报告安全工作时间，针对的是一种常见失衡：企业可以精确展示模型能力、训练规模和产品进度，却很少以连续指标披露安全研究是否同步。工时数据能让外部观察者比较不同公司、不同阶段的安全投入趋势，也为预算、人员配置和研发节奏提供较具体的追问入口。",
+          "但工时极易成为新的形式指标。安全团队花一年撰写原则，与花一年测试智能体越权、修复漏洞，不能被视为同等产出。披露若落地，应同时要求工作类型、人员独立性、测试覆盖、严重发现和整改完成情况，并防止把一般合规或公关时间计入安全研究。时间适合作为投入线索，不应被当成安全认证。"
+        ]
+      },
+      {
+        "heading": "独立评估的价值取决于访问权，而不是评估者的头衔",
+        "body": [
+          "在前沿模型快速迭代的环境中，企业内部测试存在天然的信息与激励冲突：发布期限、算力投入和商业竞争都可能影响风险解释。引入独立评估者，可以让安全判断不完全依赖开发团队自我证明，尤其是在自我改进、网络能力和自主行动等难以从输出文本直接判断的领域。",
+          "不过，报道尚未说明评估者能接触什么。如果只能阅读企业筛选后的报告，独立性就主要停留在名义上。有效制度需要明确模型版本、训练与评测记录、内部事故、工具权限及员工访谈的访问边界，同时披露评估者的付费关系和异议处理。独立评估应当有权得出不受企业欢迎的结论，并确保这些结论不会被静默搁置。"
+        ]
+      },
+      {
+        "heading": "限制自我改进之前，立法者必须先回答「什么行为需要减速」",
+        "body": [
+          "利用 AI 改进下一代 AI 不是单一动作：它可以包括辅助编程、生成训练数据、自动搜索架构，也可以发展到系统自主完成研发闭环。不同自动化程度对应不同失控风险。如果把所有 AI 辅助研发一概纳入限制，可能增加合规成本却抓不住关键风险；如果定义过窄，又可能让真正需要人工审查的高自动化流程落在规则之外。",
+          "因此，后续文本应以可观察行为划定义务，例如自动研发占用的计算资源、系统能否修改自身目标或权重、关键阶段是否必须人工批准，以及异常时能否停止。加州若要以紧急程序推进，更需要公开这些定义和评估依据。紧迫性可以加快讨论，却不能替代对适用边界和意外后果的审查。"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2026 年 12 月 7 日",
+        "title": "Becker 公布前沿 AI 安全提案",
+        "detail": "提案包括安全工时定期报告、独立评估与自我改进限制，获州总检察长 Rob Bonta 支持。"
+      },
+      {
+        "date": "2027 年 1 月 4 日",
+        "title": "州议会按现有日程复会",
+        "detail": "Becker 希望以更紧急的时间表推进，并在数月内完成立法。"
+      },
+      {
+        "date": "后续立法阶段",
+        "title": "紧急生效需两院各三分之二支持",
+        "detail": "法案仍需通过州参众两院并由州长签署；公开报道尚未披露完整文本和具体罚则。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "California senator proposes bill to tighten AI safety",
+        "publisher": "The Sacramento Bee",
+        "url": "https://www.sacbee.com/news/politics-government/capitol-alert/article318387718.html"
+      },
+      {
+        "title": "California Lawmakers to Unveil Pacing Bills; NSA May Restrict Cryptography Research",
+        "publisher": "The Information",
+        "url": "https://www.theinformation.com/newsletters/ai-agenda/california-lawmakers-unveil-pacing-bills-nsa-may-restrict-cryptography-research"
+      }
+    ]
+  },
+  {
     "slug": "white-house-ai-accord-december-31-external-auditors-january-controls-2026",
     "title": "六家 AI 公司的安全承诺有了日期：年底聘外部审计，明年 1 月建最低内控",
     "subtitle": "12 月 3 日，白宫 AI 工作组与 SpaceX、Google、Meta、Nvidia、OpenAI、Anthropic 商定实施时间表：12 月 31 日前建立内部安全团队、聘请外部审计师并公布技术控制路线；2027 年 1 月 31 日前形成最低内控标准。协议仍是自愿安排，没有审计完成期限，也没有失约罚则。",
     "category": "AI 治理",
     "date": "2026-12-07",
     "readTime": "5 分钟",
-    "featured": true,
     "tags": [
       "白宫",
       "外部审计",
@@ -11237,6 +11388,6 @@ export const siteInfo = {
   "name": "科学伦理观察",
   "englishName": "Science Ethics Digest",
   "description": "追踪 AI、生物医学、神经科学、环境与数据技术的伦理事件：以短读呈现事实、利益冲突与独立分析，并附可核验来源。",
-  "updatedAt": "2026-12-07",
-  "issueLabel": "第 57 期 · 2026-12-07"
+  "updatedAt": "2026-12-08",
+  "issueLabel": "第 58 期 · 2026-12-08"
 };
