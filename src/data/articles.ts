@@ -33,13 +33,169 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "nuffield-14-day-rule-30-day-embryo-research-recommendation-2026",
+    "title": "英国伦理机构建议胚胎研究「14 天上限」延至 30 天：仍须逐项审批与修法",
+    "subtitle": "Nuffield Council on Bioethics 12 月 8 日发布审查报告，建议将英国人类胚胎体外培养上限从 14 天延至 30 天；超过 14 天的项目必须说明所需的具体期限，并由 HFEA 逐案批准、作为可执行的许可条件。新规则尚未成为法律。",
+    "category": "生物伦理",
+    "date": "2026-12-08",
+    "readTime": "7 分钟",
+    "featured": true,
+    "tags": [
+      "胚胎研究",
+      "14 天规则",
+      "英国",
+      "公众参与"
+    ],
+    "summary": "这份报告的价值不只是把 14 改成 30，而是试图把一次边界移动变成一套可约束的程序：30 天只是法定上限，每个项目仍须证明为何需要更长时间，并接受监管者持续检查。但科学价值、公众对话与道德正当性不能互相替代。尤其是在延长培养尚面临技术障碍、临床收益仍属远期预期的阶段，立法讨论应把不确定性、捐赠者同意和停止条件写清，而不是把「未来可能减少痛苦」当作已经兑现的收益。",
+    "eventDescription": [
+      "英国独立伦理机构 Nuffield Council on Bioethics 于 12 月 8 日发布《Policy options for the future of the 14-day rule on human embryo research》。由曼彻斯特大学医疗法律与监管教授 Sarah Devaney 主持的工作组认为，在严格条件和强有力监管下，延长现有时限有充分理由；建议的新上限为 30 天，而不是让所有研究自动培养到第 30 天。超过 14 天的申请须说明项目所需的具体期限，由英国人类受精与胚胎学管理局（HFEA）逐案审批和检查，并将该期限设为可执行的许可条件。",
+      "支持延长的核心科学理由，是第 14—28 天仍被称为人类发育的「黑箱」：心脏开始跳动和血液循环开始，神经管闭合并逐步形成脑与脊髓，多个早期器官也在这一阶段建立。工作组认为，研究这些过程可能帮助理解先天性疾病、流产和不孕，并改善辅助生殖相关研究。Francis Crick 研究所副所长 James Briscoe 同时提醒，研究者目前尚未成功把人类胚胎在体外培养到两周以上，进展可能缓慢，潜在临床收益可能需要多年才会出现。",
+      "审查包含英国四地的公众对话：21 个不同群体参与社区讨论，约 100 人参加公民峰会。参与者重视研究可能带来的健康与生育收益，也偏好明确的固定上限、强有力的监管、胚胎捐赠者知情同意，以及许可委员会中的多元代表。他们没有被要求表决一个具体天数，而是讨论多种时限选项。因此，公众对话为报告提供了价值判断与治理要求，不能直接等同于全民授权。",
+      "14 天规则于 1990 年写入英国《人类受精与胚胎学法》，后来成为多个法域采用的治理参照。此次发布的是独立机构的政策建议；只有英国政府提出修法、议会表决批准，现行法律才会改变。科学媒体中心汇集的反应也显示分歧：支持者强调发育研究和 HFEA 的监管能力，奥斯陆大学实践伦理教授 Anna Smajdor 则质疑以科学家预测的远期收益引导公众判断，认为这些收益具有高度推测性。"
+    ],
+    "analysis": [
+      {
+        "heading": "30 天应是天花板，不是研究项目的默认终点",
+        "body": [
+          "这项建议最值得保留的设计，是把「法定上限」与「项目许可期限」分开。若法律只写一个 30 天，而不审查每项研究是否确有必要，上限很容易在实践中变成常规培养时长。逐案说明科学问题、所需最短时间和停止条件，才能让「延长」保持为例外性的研究授权，而非一次不声不响的全面放行。",
+          "这也给未来修法提出了可核验的标准：HFEA 应公开申请所针对的发育问题、批准期限及理由、异常形态监测和终止规则，并定期报告实际培养到了哪一天。若这些信息不可见，公众只能看到上限不断外移，却无法判断每一次外移是否对应独立、必要的科学收益。"
+        ]
+      },
+      {
+        "heading": "公众参与不是把伦理选择外包给一场民调",
+        "body": [
+          "21 组社区对话和公民峰会比单纯引用支持率更有价值，因为参与者能够讨论同意、监督、固定边界等制度细节，也能让宗教观点和少数群体进入决策材料。但小型审议程序的功能是揭示价值冲突、检验论证，不是代替整个社会决定胚胎的道德地位。报告自己已经承认，不同发育标志不能自动确立一条无争议的道德界线。",
+          "更重要的是知识不对称。参与者对收益的判断依赖专家如何描述证据，而延长研究最直接受益的机构往往也是科学前景的叙述者。立法材料因此应并列呈现支持意见、Smajdor 对推测性收益的批评，以及 Briscoe 对现有培养能力的谨慎说明。只有把「尚不知道」放在与「可能做到」同样醒目的位置，公众参与才不是为既定答案补充合法性。"
+        ]
+      },
+      {
+        "heading": "英国若改法，真正需要输出的是监管能力而非一个数字",
+        "body": [
+          "14 天规则之所以具有国际影响，不只是因为数字简洁，而是因为它曾把科学许可、伦理争议和法律责任装进同一套可执行框架。30 天建议若被其他国家参考，也应连同逐案许可、最短必要期限、捐赠者同意、独立审查和持续监测一起考虑；只复制天数而缺少监管资源，会复制开放程度，却复制不了约束。",
+          "科学研究具有跨境合作和人员流动特征，一国放宽还可能改变研究项目的选址激励。英国在讨论修法时，应预先公开跨境合作项目的适用规则和数据共享要求，避免较宽松法域成为规避审查的捷径。与此同时，不同社会对胚胎道德地位的分歧不会因为一份报告消失；国际协调的目标应是防止监管套利和保护研究参与者，而不是强迫所有国家接受同一伦理答案。"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "1984 年",
+        "title": "Warnock 报告提出 14 天界限",
+        "detail": "这一建议以原条出现和胚胎个体化等发育特征为参照，后来成为英国立法与国际讨论的重要基础。"
+      },
+      {
+        "date": "1990 年",
+        "title": "英国将 14 天规则写入法律",
+        "detail": "《人类受精与胚胎学法》确立现有时限，并由此形成 HFEA 许可和监管体系。"
+      },
+      {
+        "date": "2026 年 12 月 8 日",
+        "title": "Nuffield 建议设 30 天上限",
+        "detail": "超过 14 天的项目须逐案说明具体期限，由 HFEA 批准并检查；建议仍需政府推动修法及议会通过。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Policy options for the future of the 14-day rule on human embryo research",
+        "publisher": "Nuffield Council on Bioethics",
+        "url": "https://www.nuffieldbioethics.org/publication/policy-options-for-the-future-of-the-14-day-rule-on-human-embryo-research/"
+      },
+      {
+        "title": "Extend 14-day limit on embryo research to 30 days, says ethics body",
+        "publisher": "New Scientist",
+        "url": "https://www.newscientist.com/article/2602919-extend-14-day-limit-on-embryo-research-to-30-days-says-ethics-body/"
+      },
+      {
+        "title": "Expert reaction to report from an independent ethics body recommending extension of UK’s 14-day limit on human embryo research to 30 days",
+        "publisher": "Science Media Centre",
+        "url": "https://www.sciencemediacentre.org/expert-reaction-to-report-from-an-independent-ethics-body-recommending-extension-of-uks-14-day-limit-on-human-embryo-research-to-30-days/"
+      }
+    ]
+  },
+  {
+    "slug": "eu-artificial-placenta-womb-ethical-governance-briefing-2026",
+    "title": "欧洲议会为体外妊娠划出概念边界：人工胎盘不等于人工子宫",
+    "subtitle": "欧洲议会法律事务委员会委托的简报盘点 8 种人工胎盘原型：目标是在有限时间内支持极早产儿，而不是从受孕到分娩的完整体外妊娠。报告预计首次人体试验可能在未来十年内出现，建议欧盟优先制定试验伦理、父母决策与长期随访规则。",
+    "category": "生物伦理",
+    "date": "2026-12-07",
+    "readTime": "7 分钟",
+    "tags": [
+      "人工胎盘",
+      "人工子宫",
+      "极早产儿",
+      "欧盟治理"
+    ],
+    "summary": "欧洲议会这份简报首先纠正了一个会扭曲监管的概念混用：正在接近临床转化的人工胎盘，与能够从受孕支持到分娩的人工子宫不是同一种技术。前者已是极早产治疗的研究问题，后者仍属设想。这个区分决定了治理的优先级——当前最紧迫的不是讨论科幻式生育工厂，而是首次人体试验中谁算研究参与者、如何取得有效同意、何时可以停止支持，以及一名已经离开母体却仍保持胎儿生理状态的生命应获得何种法律保护。",
+    "eventDescription": [
+      "欧洲议会法律事务委员会（JURI）委托发布的 12 月简报《Artificial womb technologies: state of the art and the ethical landscape》，由鲁汶大学 Alice Cavolo 博士撰写，文件编号 PE 796.035。简报梳理体外妊娠技术的研发现状、欧洲法律框架与伦理争议，并向欧盟机构和欧洲议会提出分级治理建议。它是一份政策研究简报，不是已通过的法律，也不意味着欧盟已经批准任何人体试验。",
+      "报告把人工胎盘（artificial placenta，AP）与人工子宫（artificial womb，AW）明确区分。AP 旨在让孕周约 22—25 周、处于生存边缘的极早产儿在类胎盘环境中获得有限时间的支持，预计最长约四周，之后仍需转入常规新生儿重症监护；目标是减少死亡和并发症，而不是替代完整妊娠。AW 则指从受孕到分娩全程在体外完成的系统，目前既不存在，也无法仅靠缩小现有 AP 原型并与试管婴儿技术拼接来实现。",
+      "简报列出 8 种处于不同研发阶段的 AP 原型。费城儿童医院的 EXTEND 已在羔羊中开展多轮测试，研发者正与美国 FDA 讨论首次人体试验，报告预计试验可能在未来十年内出现；澳大利亚和日本的 EVE、西班牙巴塞罗那团队的系统也做过羔羊实验。荷兰、德国和意大利合作的 AquaWomb/PLS 尚未进行动物测试，另有面向猪模型的系统以及整合肺、肾支持的 ArtPlac。不同设计的循环驱动、液体环境和验证程度并不相同。",
+      "报告认为，AP 在欧盟医疗器械法规下很可能属于高风险的 III 类器械，需要临床研究，但器械安全规则不足以回答所有问题。离开母体、尚未建立自主呼吸并维持胎儿生理状态的对象，究竟按新生儿还是新的「gestateling」类别处理，会影响保护、父母权限和停止治疗的决定。报告建议设立包含产科、新生儿科、伦理、法律、患者和残障研究代表的欧盟专家组，并制定关于知情同意、父母分歧、终止支持及长期随访的专门指引。"
+    ],
+    "analysis": [
+      {
+        "heading": "概念精确不是术语洁癖，而是在决定谁先被监管",
+        "body": [
+          "把 AP 和 AW 都称为「人造子宫」，会让公众误以为从胚胎到婴儿的完整机器生育已经临近，也会把极早产治疗试验拖入另一场抽象争论。两者在目标人群、技术难度、风险和伦理问题上都不同。AP 的合理比较对象是现有新生儿重症监护，AW 才会更直接触及生育分工、完整亲权和体外培育的制度重构。",
+          "因此，报告把监管优先级给 AP 是正确的。欧盟近期需要审查的是动物证据是否足以支持人体研究、器械故障如何处置、受试者如何退出，以及随访持续多久。对于尚不存在的 AW，更适合开展法律概念和社会影响的前瞻研究，而不是用假想技术制造立即全面立法或全面禁止的压力。"
+        ]
+      },
+      {
+        "heading": "首次试验不能只登记一个「婴儿受试者」",
+        "body": [
+          "AP 干预至少有两个相互关联却不能合并的临床阶段：把胎儿从母体转入装置时，孕妇承受手术和麻醉等风险；装置支持阶段，婴儿承受循环、感染、发育和设备失效风险。报告强调孕妇是独立研究参与者，其利益不总与胎儿完全一致，这一点应成为试验伦理审查的起点，而不是知情同意书的补充句子。",
+          "在极早产等高压情境下，父母可能在极短时间内作出决定，形式签字并不等于充分理解。试验设计需要设置冷静、可理解的咨询程序，说明与标准治疗的比较、未知风险和退出后果，并预先规定父母意见不一致及要求停止支持时由谁裁决。长期神经发育随访也不能依赖家庭自愿不断返院，而应配置资金、隐私保护和失访处理机制。"
+        ]
+      },
+      {
+        "heading": "生殖平等不能靠技术外推，身体自主也不能被装置替代",
+        "body": [
+          "AW 的支持者看到它可能减轻妊娠风险、扩展不能或不愿妊娠者的生育机会，这些可能性值得讨论。但「让妊娠外置」并不会自动消除育儿、就业、收入与医疗资源的不平等。若装置昂贵且集中于少数中心，它反而可能形成分层的生殖服务：最有条件的人获得风险转移，资源不足者仍承担原有负担。公平必须落在支付、准入和照护安排上，而不是停留在技术愿景里。",
+          "报告也明确反对把 AP 当作现实的人工流产替代方案。转入装置需要侵入性医疗操作，不能把保存胎儿生命置于孕妇身体自主之上，更不能借技术可能性迫使孕妇接受手术。未来讨论 AW 时也应坚持同一原则：多一种生殖选择可以扩展自由，把新技术设成唯一可接受的道路则会缩小自由。"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2017 年",
+        "title": "EXTEND 公布极早产羔羊研究",
+        "detail": "费城儿童医院团队以液体环境和脐血管连接的外部氧合系统支持羔羊，为后续人工胎盘研究提供重要动物证据。"
+      },
+      {
+        "date": "2023 年 9 月",
+        "title": "FDA 儿科咨询委员会讨论人体研究问题",
+        "detail": "监管材料聚焦非临床证据、直接受益前景、风险缓解和父母许可，并未等于批准人体试验。"
+      },
+      {
+        "date": "2026 年 12 月",
+        "title": "欧洲议会发布分级治理简报",
+        "detail": "报告盘点 8 种 AP 原型，明确 AW 尚属假想，并建议优先准备 AP 临床研究、同意和长期随访规则。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Artificial womb technologies: state of the art and the ethical landscape",
+        "publisher": "European Parliament, Policy Department for Justice, Civil Liberties and Institutional Affairs",
+        "url": "https://www.europarl.europa.eu/RegData/etudes/BRIE/2026/796035/IUST_BRI(2026)796035_EN.pdf"
+      },
+      {
+        "title": "Background on Artificial Womb Technology",
+        "publisher": "U.S. Food and Drug Administration",
+        "url": "https://www.fda.gov/media/172252/download"
+      },
+      {
+        "title": "A Unique Womb-Like Device Could Reduce Mortality and Disability for Extremely Premature Babies",
+        "publisher": "Children's Hospital of Philadelphia",
+        "url": "https://www.chop.edu/news/unique-womb-device-could-reduce-mortality-and-disability-extremely-premature-babies"
+      }
+    ]
+  },
+  {
     "slug": "biomedicine-pharmacotherapy-136-retractions-elsevier-integrity-review-2026",
     "title": "一本期刊、136 篇撤稿：Elsevier 全面清理《Biomedicine & Pharmacotherapy》",
     "subtitle": "Retraction Watch 12 月 7 日统计，Elsevier 旗下《Biomedicine & Pharmacotherapy》2026 年已撤稿 136 篇：71 份通知涉及图像，48 份涉及参考文献；还出现署名异常、潜在 AI 使用与伦理审批缺失。论文发表于 2016—2025 年，期刊自 7 月起被 Web of Science 暂停收录。",
     "category": "研究诚信",
     "date": "2026-12-07",
     "readTime": "6 分钟",
-    "featured": true,
     "tags": [
       "Elsevier",
       "论文工厂",
@@ -11388,6 +11544,6 @@ export const siteInfo = {
   "name": "科学伦理观察",
   "englishName": "Science Ethics Digest",
   "description": "追踪 AI、生物医学、神经科学、环境与数据技术的伦理事件：以短读呈现事实、利益冲突与独立分析，并附可核验来源。",
-  "updatedAt": "2026-12-08",
-  "issueLabel": "第 58 期 · 2026-12-08"
+  "updatedAt": "2026-12-09",
+  "issueLabel": "第 59 期 · 2026-12-09"
 };
