@@ -33,13 +33,179 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "giorcelli-aer-retraction-jpe-archival-data-scrutiny-2026",
+    "title": "从字体鉴定到合作者申请撤稿：UCLA 经济史研究面临扩围核查",
+    "subtitle": "《American Economic Review》12 月 1 日撤回 Michela Giorcelli 的 2019 年论文后，合作者 Petra Moser 发现另一篇意大利歌剧版权研究的原始资料存在问题，并向《Journal of Political Economy》申请撤稿。至少五篇其他论文受到网络质疑，但尚不能据此认定不端。",
+    "category": "研究诚信",
+    "date": "2026-12-09",
+    "readTime": "7 分钟",
+    "featured": true,
+    "tags": [
+      "经济史",
+      "档案证据",
+      "撤稿",
+      "UCLA"
+    ],
+    "summary": "这起事件把经济学研究中最难复核的一类证据推到台前：不是可下载的数据表，而是研究者从旧档案中抄录、拍摄和转写的材料。AER 的正式撤稿有评论、档案比对和独立字体鉴定支撑；JPE 目前收到的是合作者撤稿申请，其他论文则主要停留在 PubPeer 与社交媒体质疑阶段，三者必须分开。真正需要改革的是档案证据的保管链与核查激励，而不是让所有经济史研究背负集体嫌疑，或用网络审判替代机构调查。",
+    "eventDescription": [
+      "《American Economic Review》（AER）12 月 1 日撤回加州大学洛杉矶分校经济学者 Michela Giorcelli 的 2019 年论文《The Long-Term Effects of Management and Technology Transfers》。论文研究二战后意大利管理培训和技术转移。慕尼黑大学经济史学者 Davide Cantoni 在同期评论中指出，论文所称培训项目覆盖五个省、共有 1,275 名经理参加等关键事实，在二手文献和所列档案中找不到支持，项目规模实际明显更小，也未见所述地域限制。",
+      "AER 调查还涉及论文作者为回应质疑而提交的档案图像。根据撤稿通知及 Retraction Watch 报道，美国经济学会委托独立字体专家检查 10 幅图像，其中 9 幅被认定全部或部分文字是在现代数字时代以现代字体排印，第 10 幅也很可能至少有部分文字被替换。编辑据此表示不再相信论文结果与结论。Giorcelli 不同意撤稿；这是她研究记录中已经完成期刊程序的一篇，而后续其他作品的问题尚处于不同阶段。",
+      "Retraction Watch 12 月 9 日报道，纽约大学 Stern 商学院经济史学者 Petra Moser 在 AER 撤稿后开始复查她与 Giorcelli 合著、2020 年发表于《Journal of Political Economy》（JPE）的论文。该文利用拿破仑时期不同地区版权制度的差异研究意大利歌剧。Moser 12 月 5 日公开表示，她与学生核查原始文件时发现了问题，并已联系期刊申请撤稿。JPE 主编 Esteban Rossi-Hansberg 回应称，期刊会在彻底分析事实后采取适当行动，因此这篇论文目前不能写成已被 JPE 正式撤回。",
+      "PubPeer 和 X 上的评论者还对至少五篇其他论文提出疑问，包括 2024 年《The Manchester School》论文中的数据疑似复制自另一主题的 2021 年文章、2026 年《Review of Economic Studies》论文原始数据与早期工作稿不一致，以及 2022 年另一篇 JPE 论文出现被认为不太可能的统计特征。这些仍属待核查质疑。Giorcelli 未回应 Retraction Watch 多次置评请求；UCLA 仅表示会依 Policy 993 处理研究不端指控，并以保护程序完整性为由不评论个案，未确认是否已启动调查。"
+    ],
+    "analysis": [
+      {
+        "heading": "档案研究也需要一条可审计的证据保管链",
+        "body": [
+          "经济学关于可复现性的讨论通常聚焦代码、回归表和公开数据库，但经济史的核心证据可能是一张档案照片、一段手工转录或一份只有作者见过的目录记录。若缺少馆藏位置、盒号、原件页码、拍摄时间和转写对应关系，后来的研究者很难区分档案误读、引用错位、数据加工错误与材料真实性问题。",
+          "更稳妥的做法不是要求所有历史资料立即公开，而是建立分层核查：公开可公开的目录与高分辨率图像，对版权或访问受限材料则由期刊数据编辑保密查验，并保存文件版本和转写规则。字体鉴定在本案中提供了特殊证据，但制度目标应是让异常更早通过来源追踪被发现，而不是把每本期刊都变成文书司法鉴定机构。"
+        ]
+      },
+      {
+        "heading": "撤稿、申请撤稿与网络质疑不能压成同一个定论",
+        "body": [
+          "AER 已完成评论、回应、专家鉴定和编辑决定；JPE 收到的是合作者基于原始资料问题提出的撤稿请求；其他论文目前主要面临网络提出的异常。这些证据等级不同，对作者责任、合作者责任和研究结论的影响也不同。把它们合并成「更多造假曝光」，会超出当前可核验事实，也会削弱正式调查所需的可信度。",
+          "Moser 主动复查并联系期刊，展示了合作者纠正记录的职责，但这并不自动回答她或其他共同作者何时、以何种程度知道问题。期刊与 UCLA 应独立核查原始文件、版本流转和各自贡献，同时给予当事人回应机会。公开讨论可以指出值得检查的材料，却不应替代对主观故意、疏忽和诚实错误的区分。"
+        ]
+      },
+      {
+        "heading": "加强审查不能把经济史变成只有大团队才能做的研究",
+        "body": [
+          "伯克利经济学者 Chenzi Xu 担心，这起高曝光案件会让编辑对经济史中新档案、新证据整体提高戒心。这个风险真实存在：原创档案研究本就耗时，若所有期刊用同样的高强度鉴证门槛回应，资源较少的研究者可能最先退出，领域则会偏向容易下载的数据，而不是更重要但更难取得的历史问题。",
+          "改革应把成本集中在风险最高的环节，例如支撑识别策略的关键档案、异常版本变化和无法定位的馆藏，而不是无差别增加所有材料的形式负担。期刊还应让建设性复核在职称和引用评价中获得认可。否则，核查仍主要依赖少数合作者在丑闻后自费补洞，系统并没有真正改变。"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2025 年初",
+        "title": "AER 开始核查 2019 年论文",
+        "detail": "Cantoni 向编辑指出历史记录与论文关键事实之间的差异，随后提交正式评论。"
+      },
+      {
+        "date": "2026 年 12 月 1 日",
+        "title": "AER 正式撤稿",
+        "detail": "编辑结合档案核查与独立字体鉴定撤回论文；这是 AER 历史上第三次撤稿，Giorcelli 对此决定持异议。"
+      },
+      {
+        "date": "2026 年 12 月 5 日",
+        "title": "合作者披露另一篇论文的原始资料问题",
+        "detail": "Moser 表示已复查意大利歌剧版权研究并联系 JPE 申请撤稿，期刊尚待完成事实分析。"
+      },
+      {
+        "date": "2026 年 12 月 9 日",
+        "title": "更多论文受到公开质疑",
+        "detail": "Retraction Watch 汇总至少五篇其他作品的网络疑问；这些质疑尚未形成期刊或机构的不端结论。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "More papers by UCLA economist under question after AER retraction",
+        "publisher": "Retraction Watch",
+        "url": "https://retractionwatch.com/2026/12/09/michela-giorcelli-ucla-economist-american-economic-review-journal-political-economy-retraction/"
+      },
+      {
+        "title": "Retraction of \"The Long-Term Effects of Management and Technology Transfers\"",
+        "publisher": "American Economic Review / American Economic Association",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.2026notice"
+      },
+      {
+        "title": "The Long-Term Effects of Management and Technology Transfers: Comment",
+        "publisher": "American Economic Review / American Economic Association",
+        "url": "https://www.aeaweb.org/articles?id=10.1257/aer.20250473"
+      },
+      {
+        "title": "Journal’s investigation into paper finds modern text in images “produced” in mid-20th century",
+        "publisher": "Retraction Watch",
+        "url": "https://retractionwatch.com/2026/12/04/journals-investigation-into-paper-finds-modern-text-in-images-produced-in-mid-20th-century/"
+      }
+    ]
+  },
+  {
+    "slug": "synthetic-biology-equity-ethics-by-design-global-south-2026",
+    "title": "合成生物学的公平不能后补：从青蒿素与 QS-21 看设计阶段的利益分配",
+    "subtitle": "Fiocruz 研究者 Diogo Corecha 与 Murilo Vilaça 12 月 9 日在《Frontiers in Genetics》发表观点文章，主张把伦理审查前移到研究目标、资源来源、所有权和生产方式尚可改变之时，并以半合成青蒿素和疫苗佐剂 QS-21 说明全球南方的生计、原住民知识与数据权益问题。",
+    "category": "生物伦理",
+    "date": "2026-12-09",
+    "readTime": "7 分钟",
+    "tags": [
+      "合成生物学",
+      "全球南方",
+      "利益分享",
+      "原住民权利"
+    ],
+    "summary": "这篇文章的重要性不在于报告了一项新实验，而在于把「技术是否安全」与「技术由谁决定、谁受益」重新分开。符合生物安全规范的项目，仍可能把研究议程、生产能力和数据控制权集中在资源充足的机构手中。作者提出的伦理设计也不应被理解为在团队里增加一名伦理顾问：若受影响群体不能改变目标、拒绝方案或分享所有权，参与仍只是装饰。文章对证据边界的克制同样值得肯定——青蒿素农户的生计冲击是规模化生产下的潜在风险，QS-21 酵母合成则是实验室结果，都不能被写成已经发生的替代或损害。",
+    "eventDescription": [
+      "巴西 Oswaldo Cruz 基金会（Fiocruz）Sergio Arouca 国立公共卫生学院的 Diogo Corecha 与 Murilo Vilaça，于 12 月 9 日在《Frontiers in Genetics》发表《Synthetic biology for equity: a cautiously critical perspective》。这是一篇观点文章，依据政策文件、既有案例和治理研究展开论证，并不提供新的实验数据。作者认为，公平不仅是最终产品能否送达低收入地区，还包括谁能决定研究问题、谁承担成本、谁的知识得到承认，以及项目结束后哪些科研与生产能力留在当地。",
+      "半合成青蒿素案例用于说明生产方式改变可能重新分配收益。既有讨论担心，如果微生物发酵生产成功扩大，药物原料采购可能减少对种植青蒿（Artemisia annua）农户的依赖。作者明确指出，现有来源没有证明微生物生产已经造成可测量的农户退出种植或收入损失；这是取决于规模化生产的潜在风险。伦理评估因此应识别现有供应链中的农户、工人和地方知识，在实施前评估替代路径，并持续监测，而不是事后才寻找受影响者。",
+      "第二个案例是已用于获批疫苗配方的佐剂 QS-21。商业供应仍依赖从南美洲皂树（Quillaja saponaria）提取，2024 年研究已在工程酵母中实验性实现其完整生物合成，但这不等于商业化量产，也不保证生态压力必然降低。文章同时强调，皂树药用与 Mapuche 传统生态知识相关；即使未来不再砍伐或提取树木，资源来源、相关知识和利益分享问题也不会因生产方式改变而自动消失。",
+      "文章把讨论延伸到数字序列信息（DSI）：序列可以脱离实物样本储存、共享和商业化，开放获取并不必然让来源社区参与解释、再利用和收益分配。目前 DSI 尚无国际统一定义，《生物多样性公约》进程已建立遗传资源 DSI 多边利益分享机制的运行安排。作者建议，在研究目标尚可修改时就引入受影响群体，明确资助者、大学、企业、数据平台和监管者责任，并让利益分享、当地能力建设和退出安排能够监督和执行。"
+    ],
+    "analysis": [
+      {
+        "heading": "伦理进入得越早，越应该讨论「不做什么」",
+        "body": [
+          "研发后期才开展的伦理审查，往往只能调整告知文本、风险沟通或部署速度，因为研究目标、知识产权和供应链已经锁定。伦理设计真正有用的时间点，是在替代技术、非技术方案和不同生产关系仍可比较之时。此时应允许讨论暂缓、改道甚至不做，而不只是为既定项目寻找更容易被接受的表达。",
+          "这也意味着评价伦理工作不能只看团队是否有顾问、开过几次会，而要看会议之后哪些决定被改变。资助机构可以要求申请者记录方案如何回应受影响群体、为何拒绝替代路径，以及社区反对是否触发重新设计。没有这些可追踪的决定，「伦理前置」仍可能只是一份更早提交的合规文件。"
+        ]
+      },
+      {
+        "heading": "产品可及不等于能力公平，培训也不等于决策权",
+        "body": [
+          "把药物、种子或平台送到资源较少地区，只能解决部分使用问题。如果设备维护、质量标准、监管专业知识和规模化生产仍依赖外部机构，当地就无法独立评估风险、调整产品或维持供应。项目评价应追问结束后留下了什么：不仅是论文和短期培训，还包括实验室、工程团队、生产设施、数据治理能力及可持续经费。",
+          "不过，基础设施也不能替代权力。地方研究者即使进入项目，若仍无法决定研究议程、许可证和收益分配，就可能只是执行既定路线。受影响群体需要能够修改、拒绝和退出安排，并拥有独立法律与技术资源。对原住民知识尤其如此：引用知识来源是承认，能否共同治理后续使用才决定这种承认有没有实质。"
+        ]
+      },
+      {
+        "heading": "数字化不应成为绕开利益分享的物理漏洞",
+        "body": [
+          "遗传资源治理长期围绕实物样本的取得和跨境转移展开，而 DSI 可以让研发在不移动样本的情况下进行。若利益分享只附着在物理材料上，数字化就会把同一资源和相关知识的权益切断。反之，若简单把所有开放序列都视为受限资产，又可能伤害基础研究、疾病监测和国际合作。治理需要区分开放科学与使用权责，而不是在完全自由与全面封闭之间二选一。",
+          "更可操作的方向是保留序列来源、相关知识和后续商业使用的记录，在适当情形下让来源社区参与许可、收益和治理规则的制定，并用多边机制降低逐笔谈判的负担。文章提醒现有国际文书并不自动覆盖每个项目或每种 DSI 使用，这一点很重要：公平不能靠援引一个协议名称来宣布完成，仍须落实为具体、可监督的义务。"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2024 年",
+        "title": "QS-21 在工程酵母中实现实验性完整合成",
+        "detail": "研究提供替代提取路线的实验证据，但没有证明商业化量产或更低生态影响。"
+      },
+      {
+        "date": "2024 年",
+        "title": "《生物多样性公约》推进 DSI 利益分享机制",
+        "detail": "COP16 就多边利益分享机制运行安排作出决定，并推进合成生物学能力建设和知识分享。"
+      },
+      {
+        "date": "2026 年",
+        "title": "COP17 通过合成生物学行动计划",
+        "detail": "行动计划属于自愿、非重复和补充性工具，同时强调参与、预防原则及环境释放的逐案科学评估。"
+      },
+      {
+        "date": "2026 年 12 月 9 日",
+        "title": "全球南方公平治理观点文章发表",
+        "detail": "作者以青蒿素和 QS-21 为案例，提出将参与、当地能力和可执行责任纳入伦理设计。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "Synthetic biology for equity: a cautiously critical perspective",
+        "publisher": "Frontiers in Genetics",
+        "url": "https://www.frontiersin.org/journals/genetics/articles/10.3389/fgene.2026.2007623/full"
+      },
+      {
+        "title": "Synthetic biology equity depends on decisions made before designs are locked in",
+        "publisher": "Bioengineer.org",
+        "url": "https://bioengineer.org/synthetic-biology-equity-depends-on-decisions-made-before-designs-are-locked-in/"
+      }
+    ]
+  },
+  {
     "slug": "nuffield-14-day-rule-30-day-embryo-research-recommendation-2026",
     "title": "英国伦理机构建议胚胎研究「14 天上限」延至 30 天：仍须逐项审批与修法",
     "subtitle": "Nuffield Council on Bioethics 12 月 8 日发布审查报告，建议将英国人类胚胎体外培养上限从 14 天延至 30 天；超过 14 天的项目必须说明所需的具体期限，并由 HFEA 逐案批准、作为可执行的许可条件。新规则尚未成为法律。",
     "category": "生物伦理",
     "date": "2026-12-08",
     "readTime": "7 分钟",
-    "featured": true,
     "tags": [
       "胚胎研究",
       "14 天规则",
@@ -11544,6 +11710,6 @@ export const siteInfo = {
   "name": "科学伦理观察",
   "englishName": "Science Ethics Digest",
   "description": "追踪 AI、生物医学、神经科学、环境与数据技术的伦理事件：以短读呈现事实、利益冲突与独立分析，并附可核验来源。",
-  "updatedAt": "2026-12-09",
-  "issueLabel": "第 59 期 · 2026-12-09"
+  "updatedAt": "2026-12-10",
+  "issueLabel": "第 60 期 · 2026-12-10"
 };
