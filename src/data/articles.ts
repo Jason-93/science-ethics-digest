@@ -33,13 +33,101 @@ export interface Article {
 
 export const articles: Article[] = [
   {
+    "slug": "bmj-open-alleged-self-peer-review-conflicts-investigation-2026",
+    "title": "当审稿人出现在作者栏：BMJ Open 调查疑似「自我审稿」",
+    "subtitle": "Retraction Watch 12 月 14 日报道，一篇美沙酮研究论文的公开审稿报告署名与第一作者 Bach Xuan Tran 高度重合；期刊正在调查。同一研究者另有多篇论文被指出由长期合作者或学生审稿，Frontiers 也已启动调查。",
+    "category": "研究诚信",
+    "date": "2026-12-14",
+    "readTime": "6 分钟",
+    "featured": true,
+    "tags": [
+      "同行评议",
+      "利益冲突",
+      "开放审稿",
+      "BMJ Open"
+    ],
+    "summary": "开放同行评议让审稿人姓名、单位和意见成为可检查的记录，也使这次疑似自我审稿得以曝光；但发表后的可见性不能替代发表前的身份与利益冲突核验。审稿报告是否提出批评，与审稿人是否独立，是两个不同问题。期刊调查应分别回答审稿程序是否被损害、论文结论是否仍获证据支持，不能把程序异常直接写成数据造假，也不能因报告看似严厉就淡化问题。对长期合作、师生关系和高频合著，应落实披露、回避与贡献核查，而不是把学术合作本身定罪。",
+    "eventDescription": [
+      "涉事论文《Concurrent drug use among methadone maintenance patients in mountainous areas in northern Vietnam》研究越南北部山区美沙酮维持治疗患者的合并用药情况。出版记录显示，稿件于 2017 年 1 月 6 日收到、同年 12 月 19 日接收，2018 年 3 月 22 日发表。Retraction Watch 核对历史稿件后报道，初投稿件列出 11 名作者，Bach Xuan Tran 排第 9；最终版本有 13 名作者，Tran 成为第一作者。作者人数和排序变化本身不是违规结论，但与审稿记录放在一起，构成需要期刊解释的完整时间线。",
+      "随论文公开的一份审稿报告署名「Tran, BX」，单位标为加拿大阿尔伯塔大学。Retraction Watch 指出，Tran 的公开履历显示他曾在该校完成博士和博士后研究。同名署名与相同机构经历形成强烈疑点，但截至本期，BMJ Open 尚未公开确认报告确由论文作者本人提交，也没有说明审稿邀请、账号使用和编辑核验分别经历了什么。因此，准确表述仍是疑似自我审稿，而非调查已经定性的身份冒用或自我评审。",
+      "共同作者、约翰斯·霍普金斯大学流行病学者 Carl Latkin 表示，自己最初并不知道审稿人是谁，并认为此事侵蚀对同行评议的信任。他同时指出，这份报告并非一味赞美，也提出了论文弱点。论文在 Web of Science 中被引用 25 次，其中 4 次来自 Tran 合著的论文。BMJ Open 确认事件正在调查，完成前不予评论；Tran 未回应 Retraction Watch 发往四个地址的邮件。",
+      "BMJ Open 的公开政策要求审稿人签署姓名、职务和机构，申报与论文相关的个人、职业或财务利益冲突，并在论文发表后公开审稿意见、历史稿件和作者回复。Retraction Watch 同篇调查还列举：F1000Research 一篇 2017 年论文的审稿报告后补注审稿人 Quan-Hoang Vuong 与一位共同作者存在职业关系；两篇 Frontiers 论文分别涉及长期合作者 Long Hoang Nguyen 和 Tran 的硕士生 C. Tat Nguyen 担任审稿人，后者与 Tran 有 131 篇合著记录。Frontiers 表示已就读者提出的疑虑启动调查，后续编辑行动取决于调查结果。"
+    ],
+    "analysis": [
+      {
+        "heading": "公开署名让问题可见，却不能替代编辑核验",
+        "body": [
+          "开放审稿的价值在本案中非常具体：读者可以把审稿人署名、机构与作者履历进行比对，不必等待内部人士披露。可是，这种透明主要发生在发表之后。若编辑系统只接收审稿人手填的姓名和单位，却没有核验其与作者名单、近期合著和指导关系的交集，公开记录就可能把一道预防性关口变成事后取证材料。",
+          "更稳妥的流程应把 ORCID、机构邮箱和账号登录记录用于身份核验，并用作者—审稿人合著网络提示直接合作、师生和同机构关系，再由编辑作实质判断。自动筛查只能提出风险信号，不能凭姓名相似或共同发文就宣布不端；但最终接受审稿邀请前，必须有人对高风险匹配作出有记录的回避或许可决定，而不能把责任推给审稿人自觉。"
+        ]
+      },
+      {
+        "heading": "审稿意见是否严厉，与审稿是否独立是两回事",
+        "body": [
+          "Latkin 提到报告也指出论文弱点，这一细节应被保留，却不能用来证明程序无碍。同行评议的独立性不仅体现在最后写几句批评，还包括谁能看到保密稿件、谁能界定需要修改的问题、谁的意见会影响编辑决定。即使一份由利益相关者提交的报告内容严格，作者与审稿人角色重合仍会破坏评价程序的可信度。",
+          "反过来，程序受损也不自动证明研究数据虚假。期刊应保存邀请邮件、账号与审稿记录，先确认身份、利益冲突申报和编辑处置，再由无利益冲突的专家评估论文方法与结论是否仍然成立；必要时才进一步核查原始数据。更正、关注声明或撤稿应对应不同的证据和责任层级，而不是在「全文必然造假」与「审稿有批评所以没事」之间二选一。"
+        ]
+      },
+      {
+        "heading": "合作关系需要管理，不应被简化为人脉定罪",
+        "body": [
+          "长期合作和高频合著不是天然的不端证据，稳定团队可以积累难以替代的研究能力。问题在于，合作者、导师与学生之间存在专业利益甚至权力差异，形式上的无利益冲突声明未必足以保证独立评价。Frontiers 现行政策把近两年共同研究或发表、近三年直接或间接指导关系列为需要考虑的冲突，正是要求编辑管理这些关系，而不是等读者发现后再补一句披露。",
+          "对 131 篇合著记录，合理的追问是审稿回避、实际贡献和编辑审批是否有效，而不是先验地判定每篇论文都有问题。对作者人数和排序变化的核查也应围绕贡献记录与变更程序展开，不能只凭名次推定违规。研究机构还应保护提出疑问的学生和青年研究者，避免他们因依赖导师或合作网络而沉默；同时，个案调查不应被泛化为对某一国家或整个研究群体的集体指控。"
+        ]
+      }
+    ],
+    "timeline": [
+      {
+        "date": "2017 年 1 月 6 日",
+        "title": "BMJ Open 收到初投稿件",
+        "detail": "Retraction Watch 报道，当时稿件有 11 名作者，Bach Xuan Tran 排第 9。"
+      },
+      {
+        "date": "2017 年 12 月 19 日",
+        "title": "修订稿获得接收",
+        "detail": "公开出版记录列出这一接收日期；公开审稿材料中有一份署名「Tran, BX」的报告。"
+      },
+      {
+        "date": "2018 年 3 月 22 日",
+        "title": "论文正式发表",
+        "detail": "最终版本有 13 名作者，Tran 成为第一作者，审稿报告随论文公开。"
+      },
+      {
+        "date": "2026 年 12 月 14 日",
+        "title": "疑似自我审稿问题公开",
+        "detail": "Retraction Watch 发布调查报道；BMJ Open 与 Frontiers 分别确认相关调查正在进行。"
+      }
+    ],
+    "sources": [
+      {
+        "title": "‘Mind-boggling’: Author appears to have peer reviewed his own paper",
+        "publisher": "Retraction Watch",
+        "url": "https://retractionwatch.com/2026/12/14/bmj-open-author-appears-to-have-peer-reviewed-own-paper/"
+      },
+      {
+        "title": "Concurrent drug use among methadone maintenance patients in mountainous areas in northern Vietnam",
+        "publisher": "BMJ Open",
+        "url": "https://bmjopen.bmj.com/content/8/3/e015875"
+      },
+      {
+        "title": "Instructions for Reviewers",
+        "publisher": "BMJ Open",
+        "url": "https://bmjopen.bmj.com/pages/reviewer-guidelines"
+      },
+      {
+        "title": "Editorial policies and publication ethics",
+        "publisher": "Frontiers",
+        "url": "https://www.frontiersin.org/guidelines/policies-and-publication-ethics"
+      }
+    ]
+  },
+  {
     "slug": "nature-histone-h1-dna-repair-duplicated-values-source-data-review-2026",
     "title": "20 个工作簿里的 165 对重复序列：《自然》DNA 修复论文进入数据核查",
     "subtitle": "Retraction Watch 12 月 11 日报道，深圳大学朱卫国团队 2025 年发表于《自然》的组蛋白 H1 论文受到 PubPeer 数值与图像质疑。评论者检查了 20 个 Excel 工作簿、71 张工作表；《自然》确认正在核查，通讯作者表示正在调取原始数据与实验记录。目前尚无更正、关注声明或撤稿。",
     "category": "研究诚信",
     "date": "2026-12-11",
     "readTime": "7 分钟",
-    "featured": true,
     "tags": [
       "源数据",
       "PubPeer",
@@ -11859,6 +11947,6 @@ export const siteInfo = {
   "name": "科学伦理观察",
   "englishName": "Science Ethics Digest",
   "description": "追踪 AI、生物医学、神经科学、环境与数据技术的伦理事件：以短读呈现事实、利益冲突与独立分析，并附可核验来源。",
-  "updatedAt": "2026-12-14",
-  "issueLabel": "第 61 期 · 2026-12-14"
+  "updatedAt": "2026-12-15",
+  "issueLabel": "第 62 期 · 2026-12-15"
 };
